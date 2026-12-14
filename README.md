@@ -64,5 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Chart is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://trychart.com
+Chart provides instant, real‑time access to verified tax transcripts and financial records from the IRS, enabling fintech companies and financial institutions to integrate comprehensive tax data into their products. The platform offers a SaaS solution that aggregates, normalizes, and delivers tax information via APIs, supporting compliance, risk assessment, and customer onboarding workflows.
+
+**Areas:** Company · Fintech · Tax Data · API · Real-time
+
+## Chart on APIs.io
+
+Everything profiled for Chart is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/chart/](https://apis.io/providers/chart/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Chart API](https://apis.io/apis/chart/chart-api/) — Chart API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-14); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Chart Webhooks](https://apis.io/asyncapis/chart/chart-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetAuthTaxPayerIdTokenResponse](https://apis.io/schemas/chart/chart-get-auth-tax-payer-id-token-response/)
+- [GetIntrospectResponse](https://apis.io/schemas/chart/chart-get-introspect-response/)
+- [PostAuthTokenResponse](https://apis.io/schemas/chart/chart-post-auth-token-response/)
+- [PostClientLinksRequest](https://apis.io/schemas/chart/chart-post-client-links-request/)
+- [PostProvidersIrsF8821UnsignedRequest](https://apis.io/schemas/chart/chart-post-providers-irs-f8821-unsigned-request/)
+- [PostProvidersIrsF8821UnsignedResponse](https://apis.io/schemas/chart/chart-post-providers-irs-f8821-unsigned-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Chart Context](https://apis.io/jsonld/chart/chart-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Chart API Rules](https://apis.io/rules/chart/chart-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Chart Authentication](https://apis.io/security/chart/chart-authentication/)
+- [Chart Domain Security](https://apis.io/security/chart/chart-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://trychart.com)
+- [Documentation](https://developer.trychart.com/)
+- [Getting started](https://developer.trychart.com/overview/quickstart)
+- [API reference](https://developer.trychart.com/llms.txt)
+- [Sign up](https://auth.trychart.com/sign-up)
+- [Changelog](https://developer.trychart.com/developer/changelog)
+- [Terms of service](https://www.trychart.com/terms)
+- [Privacy policy](https://www.trychart.com/privacy)
+- [Status](https://chartapi.statuspage.io)
+
+## API Evangelist rating
+
+**Kin Score 53.6** — developing · rubric 0.35.0 · scored 2026-12-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 68.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 27.7 |
+
+**Agent readiness 40.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/chart/](https://apis.io/providers/chart/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Chart: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/chart/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
